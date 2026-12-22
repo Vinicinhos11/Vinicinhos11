@@ -8,7 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Vinicinhos11-181717?style=for-the-badge&logo=github)](https://github.com/Vinicinhos11)
 [![Portfólio](https://img.shields.io/badge/Meu_Portfólio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-3l9w.onrender.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](COLOQUE_AQUI_SEU_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-ferreira-68a9b0365/)
 
 </div>
 
