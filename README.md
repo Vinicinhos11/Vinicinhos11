@@ -100,7 +100,7 @@ Plataforma web desenvolvida para organizar e facilitar as solicitações de supo
 
 **Tecnologias:** Python, Flask, SQLite, HTML, CSS e JavaScript.
 
-[![Repositório](https://img.shields.io/badge/ACESSAR_REPOSITÓRIO-181717?style=for-the-badge&logo=github)](https://github.com/Vinicinhos11/CHAMA-SESI)
+[![Repositório](https://img.shields.io/badge/ACESSAR_PROJETO-181717?style=for-the-badge&logo=github)](https://chama-sesi.onrender.com)
 
 ### 🔵 02. VN Instruments
 
